@@ -1,4 +1,9 @@
+.DS_Store
+_site
+.jekyll-cache
+.sass-cache
+.bundle
+vendor
 node_modules
 dist
-.DS_Store
-*.tsbuildinfo
+tmp
